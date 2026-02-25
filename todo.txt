@@ -1,0 +1,16 @@
+to do list manager app
+
+features: add task, remove task, edit task, mark task completed
+usage: private
+data storage:
+interface: 
+
+Plan Your Classes
+Task - Represents a single task
+TaskManager - Handles all task operations
+Program - User interface and main loop
+
+// 1. Create basic structure
+// 2. Implement one feature at a time
+// 3. Test each feature before moving on
+// 4. Refactor when code gets messy

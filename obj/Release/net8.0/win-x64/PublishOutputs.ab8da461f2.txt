@@ -1,0 +1,2 @@
+C:\Users\nikeh\Desktop\c#project\bin\Release\net8.0\win-x64\publish\c#project.pdb
+C:\Users\nikeh\Desktop\c#project\bin\Release\net8.0\win-x64\publish\c#project.exe
